@@ -1,5 +1,39 @@
-# React + Vite
+# NeuroWorld OS
 
+**Control the world without moving a muscle.**
+
+NeuroWorld OS is an AI-powered brain-computer-interface inspired smart room prototype designed for assistive living and paralysis support. The system simulates brain signals, detects user intent, applies a safety confirmation layer, and controls smart room devices such as lights, fans, and emergency SOS alerts.
+
+> This is an early-stage software prototype. Real EEG headset and hardware integration will be added in future versions.
+
+---
+
+## 🚀 Features
+
+- Simulated brain signal dashboard
+- Focus, relaxation, blink, and emergency pattern detection
+- Manual Mode and Brain Mode
+- Safety confirmation system
+- Cooldown protection to avoid repeated commands
+- Smart room control for Light, Fan, and SOS
+- Brain-to-room visual flow map
+- FastAPI backend
+- React frontend
+
+---
+
+## 🧠 How It Works
+
+```text
+Brain Signal / Simulator
+        ↓
+Intent Detection
+        ↓
+Safety Confirmation
+        ↓
+Device Command
+        ↓
+Smart Room Response
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
@@ -11,6 +45,4 @@ Currently, two official plugins are available:
 
 The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
